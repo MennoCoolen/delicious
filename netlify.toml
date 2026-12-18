@@ -1,0 +1,3 @@
+[build]
+  # De website staat in deze submap, niet in de root van de repository
+  publish = "Smaak verbindt site"
